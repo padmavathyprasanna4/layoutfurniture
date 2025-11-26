@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Modern Furniture Store</title>
+  <link rel="stylesheet" href="cssfiles/register.css">
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+ <!-- Google Font: Open Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+        
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg sticky-top py-3 custom-navbar">
+
+        <div class="container">
+
+            <!-- LOGO IMAGE -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="furnitureimages/logo.png" alt="Logo" style="width:70px; height:70px; object-fit:contain;">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="d-flex align-items-center">
+                   <button class="btn-cart me-3" id="openLoginModal">Register</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+<!-- HERO -->
+<section class="py-5">
+  <div class="container">
+    <div class="row align-items-center g-4 hero-row">
+      <!-- Left column -->
+      <div class="col-lg-6">
+        <div class="badge-top mb-3">The Best Online Furniture Store</div>
+
+        <h1 class="hero-title mb-2">
+          <span id="exploreText" class="text-orange-soft">Explore Our</span>
+          <span class="hero-title">
+            <span id="modernText" class="text-orange-soft">Modern</span><br>
+            <span id="furnitureText" class="text-orange-soft">Furniture collection</span>
+          </span>
+        </h1>
+
+        <div class="d-flex align-items-center mt-4">
+          <button class="btn-main">
+            Shop now
+            <i class="fa-solid fa-arrow-right-long"></i>
+          </button>
+          <button class="btn-link-underline">Enquiry Furniture</button>
+        </div>
+
+        <!-- Ratings strip -->
+        <div class="d-flex align-items-center mt-4 flex-wrap">
+          <div class="avatar-group me-3">
+            <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=200" alt="">
+            <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=200" alt="">
+            <img src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&cs=tinysrgb&w=200" alt="">
+            <img src="https://images.pexels.com/photos/1102341/pexels-photo-1102341.jpeg?auto=compress&cs=tinysrgb&w=200" alt="">
+            <span class="rating-dot rating-dot-soft">+</span>
+          </div>
+          <div>
+            <div class="fw-semibold">4.9k Ratings+</div>
+            <small class="text-muted">Trusted by 50k customers</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right column: images -->
+      <div class="col-lg-6">
+        <div class="hero-image-wrapper text-center">
+          <!-- irregular yellow shape -->
+          <div id="shapeImg" class="hero-shape-bg shape-soft"></div>
+          <!-- furniture set image -->
+          <img src="furnitureimages/furnit2.png" class="table-set-img" alt="Furniture Set">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="pb-5">
+  <div class="container">
+    <div class="why-container">
+      <h2 class="section-title">Why Choose Us</h2>
+      <div class="why-divider"><span></span></div>
+    </div>
+
+    <div class="row g-4 mt-3">
+      <div class="col-md-4">
+        <div class="why-card">
+          <div class="why-card-header">
+            <div class="why-icon why-animate">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <div class="why-card-title">Free Shipping</div>
+          </div>
+          <div class="why-card-text">Free shipping for order above Rs.500</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="why-card">
+          <div class="why-card-header">
+            <div class="why-icon why-animate">
+              <i class="fa-solid fa-credit-card"></i>
+            </div>
+            <div class="why-card-title">Flexible payments</div>
+          </div>
+          <div class="why-card-text">Multiple secure payment options</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="why-card">
+          <div class="why-card-header">
+            <div class="why-icon why-animate">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <div class="why-card-title">24 x 7 Support</div>
+          </div>
+          <div class="why-card-text">We support online all days</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS SECTION -->
+<section class="pb-5">
+  <div class="container">
+    <div class="product-section">
+      <div class="product-tagline mb-1">→ Our products</div>
+      <h2 class="section-title">Our product collections</h2>
+      <div class="product-divider"><span></span></div>
+<div class="container py-4">
+
+  <!-- Tabs -->
+  <div class="product-tabs">
+    <button class="tab-btn">All Products</button>
+    <button class="tab-btn active">Latest products</button>
+    <button class="tab-btn">Featured products</button>
+    <button class="tab-btn">Best sellers</button>
+  </div>
+  <div class="container my-5">
+    <!-- Cards Row -->
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="product-card">
+
+          <div class="wishlist-heart">
+            <i class="bi bi-heart"></i>
+          </div>
+
+          <div class="product-img-wrap">
+            <img class="auto-image" src="furnitureimages/homeimages/home1.png" alt="Teak Dressers & Mirrors"
+              data-images="furnitureimages/homeimages/home1.png, furnitureimages/homeimages/home2.png, furnitureimages/homeimages/home3.png, furnitureimages/homeimages/home4.png"
+              data-titles="Teak Dressers & Mirrors, Teak Premium Mirror Set, Modern Teak Dressing Combo, Classic Teak Mirror Collection"
+              data-descriptions="Crafted from solid teak wood, this dresser and mirror set adds timeless charm., A premium teak mirror set that brightens any bedroom., Modern dressing combo with sleek lines and ample storage., Classic teak mirror collection with a warm natural finish.">
+          </div>
+
+          <h5 class="product-title">Teak Dressers &amp; Mirrors</h5>
+          <p class="product-desc">
+            Crafted from solid teak wood, this dresser and mirror set adds timeless charm.
+          </p>
+
+          <div class="product-price">Rs. 8000</div>
+
+          <!-- Add to Cart + Shop -->
+          <div class="d-flex align-items-center justify-content-between product-bottom">
+            <button class="btn-shop">Shop now</button>
+
+            <div class="add-wrap">
+              <i class="bi bi-cart3"></i>
+              <a href="whislist.html"><span class="add-text">Add</span></a>
+              <div class="rating-stars">★★★★★</div>
+            </div>
+
+          </div>
+
+
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="product-card">
+          <div class="wishlist-heart">
+            <i class="bi bi-heart"></i>
+          </div>
+
+          <div class="product-img-wrap">
+            <img class="auto-image" src="furnitureimages/homeimages/home2.png" alt="Teak Chests & Drawers"
+              data-images="furnitureimages/homeimages/home2.png, furnitureimages/homeimages/home3.png, furnitureimages/homeimages/home4.png, furnitureimages/homeimages/home3.png"
+              data-titles="Teak Chests & Drawers, Compact Teak Storage Chest, Wide Teak Drawer Unit, Classic Teak Organizer"
+              data-descriptions="A refined teak chest of drawers designed for ample storage., Compact teak storage chest ideal for bedrooms and hallways., Wide teak drawer unit offering generous space for linens., Classic teak organizer with smooth-running drawers.">
+          </div>
+
+          <h5 class="product-title">Teak Chests &amp; Drawers</h5>
+          <p class="product-desc">
+            A refined teak chest of drawers designed to offer ample storage with a natural wood finish.
+          </p>
+          <div class="product-price">Rs. 8000</div>
+ <!-- Add to Cart + Shop -->
+          <div class="d-flex align-items-center justify-content-between product-bottom">
+            <button class="btn-shop">Shop now</button>
+
+            <div class="add-wrap">
+              <i class="bi bi-cart3"></i>
+              <a href="whislist.html"><span class="add-text">Add</span></a>
+              <div class="rating-stars">★★★★★</div>
+            </div>
+
+          </div>
+          
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="product-card">
+          <div class="wishlist-heart">
+            <i class="bi bi-heart"></i>
+          </div>
+
+          <div class="product-img-wrap">
+            <img class="auto-image" src="furnitureimages/homeimages/home1.png" alt="Teak Dining Table"
+              data-images="furnitureimages/homeimages/home1.png, furnitureimages/homeimages/home2.png, furnitureimages/homeimages/home3.png, furnitureimages/homeimages/home4.png"
+              data-titles="Teak Dining Table, Modern Teak Dining Set, Family Teak Dining Table, Classic Teak Dinner Table"
+              data-descriptions="A sleek teak dining table designed for modern homes., Modern teak dining set perfect for everyday meals., Spacious family teak dining table for gatherings., Classic teak dinner table with a rich natural finish.">
+          </div>
+
+          <h5 class="product-title">Teak Dining Table</h5>
+          <p class="product-desc">
+            A sleek teak dining table designed for modern homes with a natural wood finish.
+          </p>
+          <div class="product-price">Rs. 8000</div>
+
+          <!-- Add to Cart + Shop -->
+          <div class="d-flex align-items-center justify-content-between product-bottom">
+            <button class="btn-shop">Shop now</button>
+
+            <div class="add-wrap">
+              <i class="bi bi-cart3"></i>
+              <a href="whislist.html"><span class="add-text">Add</span></a>
+              <div class="rating-stars">★★★★★</div>
+            </div>
+
+          </div>
+
+    </div>
+  </div>
+
+  <div class="container py-5">
+
+   <h2 class="section-title">Our Clients Feedback</h2>
+    <div class="product-divider"><span></span></div>
+   
+<div class="container py-5">
+
+  <!-- CAROUSEL: no data-bs-ride / data-bs-interval (JS will control) -->
+  <div id="testimonialCarousel" class="carousel slide">
+    <div class="carousel-inner">
+
+      <!-- SLIDE 1 -->
+      <div class="carousel-item active">
+        <div class="row g-4 justify-content-center">
+
+          <div class="col-md-4">
+            <div class="testimonial-card">
+              <img src="furnitureimages/homeimages/home7.png" class="testimonial-bg" alt="">
+              <div class="testimonial-inner">
+                <div class="testimonial-avatar">
+                  <img src="furnitureimages/homeimages/home5.png" alt="">
+                </div>
+                <div class="testimonial-name">Adelina</div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">
+                  Very good experience with tracking and the furniture arrived before the promised date.
+                  This kind of comment suggests good delivery logistics and customer satisfaction in timing.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 d-none d-md-block">
+            <div class="testimonial-card">
+              <img src="furnitureimages/homeimages/home7.png" class="testimonial-bg" alt="">
+              <div class="testimonial-inner">
+                <div class="testimonial-avatar">
+                  <img src="furnitureimages/homeimages/home9.png" alt="">
+                </div>
+                <div class="testimonial-name">Client</div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">
+                   Very good experience with tracking and the furniture arrived before the promised date.
+                  This kind of comment suggests good delivery logistics and customer satisfaction in timing. 
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 d-none d-md-block">
+            <div class="testimonial-card">
+              <img src="furnitureimages/homeimages/home8.png" class="testimonial-bg" alt="">
+              <div class="testimonial-inner">
+                <div class="testimonial-avatar">
+                  <img src="furnitureimages/homeimages/home6.png" alt="">
+                </div>
+                <div class="testimonial-name">Aoran</div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">
+                  Beautiful design and quality. The furniture fits perfectly with our living room.
+                   This kind of comment suggests good delivery logistics and customer satisfaction in timing. 
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="carousel-item">
+        <div class="row g-4 justify-content-center">
+
+          <div class="col-md-4">
+            <div class="testimonial-card">
+              <img src="furnitureimages/homeimages/home8.png" class="testimonial-bg" alt="">
+              <div class="testimonial-inner">
+                <div class="testimonial-avatar">
+                  <img src="furnitureimages/homeimages/home5.png" alt="">
+                </div>
+                <div class="testimonial-name">Adelina</div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">
+                  The quality exceeded expectations and delivery was earlier than promised.
+                  This kind of comment suggests good delivery logistics and customer satisfaction in timing.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 d-none d-md-block">
+            <div class="testimonial-card">
+              <img src="furnitureimages/homeimages/home8.png" class="testimonial-bg" alt="">
+              <div class="testimonial-inner">
+                <div class="testimonial-avatar">
+                  <img src="furnitureimages/homeimages/home6.png" alt="">
+                </div>
+                <div class="testimonial-name">Aaron</div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">
+                  Very good experience with tracking and the furniture arrived before the promised date.
+                  This kind of comment suggests good delivery logistics and customer satisfaction in timing.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 d-none d-md-block">
+            <div class="testimonial-card">
+              <img src="furnitureimages/homeimages/home8.png" class="testimonial-bg" alt="">
+              <div class="testimonial-inner">
+                <div class="testimonial-avatar">
+                  <img src="furnitureimages/homeimages/home5.png" alt="">
+                </div>
+                <div class="testimonial-name">Adelina</div>
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">
+                   Very good experience with tracking and the furniture arrived before the promised date.
+                  This kind of comment suggests good delivery logistics and customer satisfaction in timing.                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      
+
+      <!-- you can add more .carousel-item slides here if you want -->
+
+    </div>
+  </div>
+
+</div>
+<section class="faq-section">
+  <div class="container">
+    <!-- Title row -->
+    <div class="row">
+      <div class="col-12">
+        <h2 class="faq-title">Frequently Asked Questions</h2>
+        <div class="product-divider"><span></span></div>
+      </div>
+    </div>
+
+    <!-- Centered FAQ box, responsive width -->
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-10 col-lg-8">
+        <div class="faq-box">
+
+          <div class="accordion" id="faqAccordion">
+
+            <!-- FAQ 1 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingOne">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseOne"
+                  aria-expanded="true"
+                  aria-controls="collapseOne"
+                >
+                  <span class="faq-question">1.) Do you offer free delivery?</span>
+                  <i class="bi bi-chevron-down faq-icon rotate"></i>
+                </button>
+              </h2>
+              <div
+                id="collapseOne"
+                class="accordion-collapse collapse show"
+                aria-labelledby="headingOne"
+                data-bs-parent="#faqAccordion"
+              >
+                <div class="accordion-body pt-0">
+                  <p class="faq-answer mb-0">
+                    Yes, we offer free standard delivery on all orders above ₹5,000.
+                    Express and scheduled delivery options are also available at checkout.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="accordion-item mt-3">
+              <h2 class="accordion-header" id="headingTwo">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="collapseTwo"
+                >
+                  <span class="faq-question">2.) How long will it take to receive my order?</span>
+                  <i class="bi bi-chevron-down faq-icon"></i>
+                </button>
+              </h2>
+              <div
+                id="collapseTwo"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingTwo"
+                data-bs-parent="#faqAccordion"
+              >
+                <div class="accordion-body pt-0">
+                  <p class="faq-answer mb-0">
+                    Most orders arrive within 5–7 business days, depending on your location
+                    and product availability.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="accordion-item mt-3">
+              <h2 class="accordion-header" id="headingThree">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree"
+                  aria-expanded="false"
+                  aria-controls="collapseThree"
+                >
+                  <span class="faq-question">3.) Can I return or exchange furniture after purchase?</span>
+                  <i class="bi bi-chevron-down faq-icon"></i>
+                </button>
+              </h2>
+              <div
+                id="collapseThree"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingThree"
+                data-bs-parent="#faqAccordion"
+              >
+                <div class="accordion-body pt-0">
+                  <p class="faq-answer mb-0">
+                    Yes, we offer returns or exchanges within 7 days of delivery,
+                    as long as the item is unused and in its original condition.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="accordion-item mt-3">
+              <h2 class="accordion-header" id="headingFour">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseFour"
+                  aria-expanded="false"
+                  aria-controls="collapseFour"
+                >
+                  <span class="faq-question">4.) Is installation included with the purchase?</span>
+                  <i class="bi bi-chevron-down faq-icon"></i>
+                </button>
+              </h2>
+              <div
+                id="collapseFour"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingFour"
+                data-bs-parent="#faqAccordion"
+              >
+                <div class="accordion-body pt-0">
+                  <p class="faq-answer mb-0">
+                    Many products include free installation. Where not included,
+                    you can add professional installation at checkout.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="accordion-item mt-3 mb-2">
+              <h2 class="accordion-header" id="headingFive">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseFive"
+                  aria-expanded="false"
+                  aria-controls="collapseFive"
+                >
+                  <span class="faq-question">5.) How can I contact customer support?</span>
+                  <i class="bi bi-chevron-down faq-icon"></i>
+                </button>
+              </h2>
+              <div
+                id="collapseFive"
+                class="accordion-collapse collapse"
+                aria-labelledby="headingFive"
+                data-bs-parent="#faqAccordion"
+              >
+                <div class="accordion-body pt-0">
+                  <p class="faq-answer mb-0">
+                    You can reach us via email, phone, or live chat from 9 AM to 8 PM,
+                    Monday to Saturday.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /accordion -->
+
+        </div><!-- /faq-box -->
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ========== TOP SERVICE STRIP ========== -->
+<section class="service-strip">
+  <div class="container">
+    <div class="row justify-content-center text-start">
+
+      <!-- Free shipping -->
+      <div class="col-12 col-md-4">
+        <div class="service-item">
+          <div class="service-icon">
+            <i class="bi bi-truck"></i>
+          </div>
+          <div>
+            <div class="service-text-title">Free shipping</div>
+            <div class="service-text-sub">free shipping on all your order</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secure payment -->
+      <div class="col-12 col-md-4">
+        <div class="service-item">
+          <div class="service-icon">
+            <i class="bi bi-shield-lock"></i>
+          </div>
+          <div>
+            <div class="service-text-title">Secure payment</div>
+            <div class="service-text-sub">We ensure your money is safe</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 24/7 support -->
+      <div class="col-12 col-md-4">
+        <div class="service-item">
+          <div class="service-icon">
+            <i class="bi bi-headset"></i>
+          </div>
+          <div>1                                
+            <div class="service-text-title">24/7 Customersupport</div>
+            <div class="service-text-sub">instant access to success</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LOGIN / REGISTER FREE POPUP -->
+<div id="loginOverlay" class="signup-overlay">
+  <div class="signup-modal login-modal">
+    <button type="button" class="signup-close" aria-label="Close">&times;</button>
+
+    <h2 class="signup-title">Register Free !</h2>
+
+    <form class="login-form">
+      <div class="signup-field no-label">
+        <input type="email" placeholder="Enter your e-mail">
+      </div>
+
+      <div class="signup-field no-label">
+        <input type="password" placeholder="Password">
+      </div>
+
+      <div class="login-row">
+        <button type="submit" class="signup-btn-main login-btn">Login</button>
+        <a href="#" class="forgot-link">Forget your password?</a>
+      </div>
+
+      <div class="login-divider">
+        <span>Sign Up Using</span>
+      </div>
+
+      <div class="social-box">
+        <button type="button" class="social-btn"><i class="fa-brands fa-google"></i></button>
+        <button type="button" class="social-btn"><i class="fa-brands fa-facebook-f"></i></button>
+        <button type="button" class="social-btn"><i class="fa-brands fa-instagram"></i></button>
+        <button type="button" class="social-btn"><i class="fa-brands fa-twitter"></i></button>
+      </div>
+
+      <p class="signup-footer-text">
+        Don’t have an account ?
+        <a href="#" class="signup-login-link" id="openSignupFromLogin">Create New Account</a>
+      </p>
+    </form>
+  </div>
+</div>
+
+<!-- SIGN UP POPUP -->
+<section id="signupOverlay" class="signup-overlay">
+  <div class="signup-modal">
+    <button type="button" class="signup-close" aria-label="Close">&times;</button>
+
+    <h2 class="signup-title">Sign Up</h2>
+
+    <form class="signup-form">
+      <div class="signup-field">
+        <input type="text" id="signupName" placeholder="Full Name">
+      </div>
+
+      <div class="signup-field">
+        <input type="email" id="signupEmail" placeholder="Email">
+      </div>
+
+      <div class="signup-field">
+        <input type="password" id="signupPassword" placeholder="password">
+      </div>
+
+      <button type="submit" class="signup-btn-main">Sign Up</button>
+
+      <p class="signup-footer-text">
+        Already have an account?
+        <a href="#" class="signup-login-link" id="openLoginFromSignup">Log in</a>
+      </p>
+    </form>
+  </div>
+</div>
+
+<!-- SUCCESS POPUP (auto disappears) -->
+<div id="successOverlay" class="success-overlay">
+  <div class="success-card">
+    <h2 class="success-title">Welcome Our Furniture</h2>
+    <p class="success-subtitle" id="successSubtitle">Signup Successfully</p>
+
+    <!-- change image path if you want another furniture image -->
+    <img src="furnitureimages/homeimages/home1.png" 
+         alt="Furniture" 
+         class="success-image">
+  </div>
+</div>
+</section>
+<!-- ========== FOOTER ========== -->
+<footer class="footer-main">
+  <div class="container">
+    <div class="row gy-4 align-items-start">
+
+      <!-- Left logo -->
+      <div class="col-12 col-md-4 col-lg-3">
+        <div class="footer-logo-circle">
+          Furniture<br/>Casino
+        </div>
+
+        <div class="mt-2 ms-2">
+          <img src="furnitureimages/footer.png" 
+               alt="Small Icon" 
+               style="width:140px; height:auto; display:block; margin-left:-15px;">
+        </div>
+      </div>
+
+      <!-- About us -->
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="footer-title">About Us</div>
+        <a href="#" class="footer-link">Who We Are</a>
+        <a href="#" class="footer-link">Our Mission</a>
+        <a href="#" class="footer-link">How It Works</a>
+        <a href="#" class="footer-link">Success Stories</a>
+      </div>
+
+      <!-- Quick links -->
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="footer-title">Quick Links</div>
+        <a href="#" class="footer-link">Browse</a>
+        <a href="#" class="footer-link">Products</a>
+        <a href="#" class="footer-link">Services</a>
+        <a href="#" class="footer-link">FAQs</a>
+        <a href="#" class="footer-link">Blog</a>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="footer-title">Contact &amp; Social</div>
+        <div class="footer-text">123 Saik Street, Chennai, TN</div>
+        <div class="footer-text">+91-7867980-688</div>
+        <div class="footer-text">furn@furniturecasino.com</div>
+
+        <div class="footer-bottom mt-3">
+          © 2025 Furniture casino. All rights reserved.
+        </div>
+
+        <div class="footer-bottom">
+          <a href="#">Terms &amp; Conditions</a> | 
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+
+      <!-- Social icons -->
+      <div class="col-12 col-md-6 col-lg-2 text-md-end">
+        <div class="footer-title">Follow Us On :</div>
+
+        <div class="footer-social-icons justify-content-md-end">
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-google"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+
+<!-- Bootstrap JS bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="jsfiles/register.js"></script>
+</body>
+</html>

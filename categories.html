@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Furniture Categories</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="cssfiles/categories.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg sticky-top py-3 custom-navbar">
+
+        <div class="container">
+
+            <!-- LOGO IMAGE -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="furnitureimages/logo.png" alt="Logo" style="width:70px; height:70px; object-fit:contain;">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="d-flex align-items-center">
+                    <div class="nav-icon-btn">
+                        <i class="bi bi-bell" id="bellIcon"></i>
+                    </div>
+                    <a href="shoppingcart.html">
+                        <div class="nav-icon-btn">
+                            <i class="bi bi-cart"></i>
+                        </div>
+                    </a>
+                    <a href="whislist.html">
+                        <div class="nav-icon-btn">
+                            <i class="bi bi-heart"></i>
+                        </div>
+                    </a>
+
+                    <div class="avatar" id="avatarToggle">
+                        <!-- Use your own avatar image here -->
+                        <img src="furnitureimages/profile.png" alt="User" />
+                    </div>
+                    <!-- My Accounts dropdown card -->
+                    <div class="account-card" id="accountCard">
+                        <div class="account-card-header">My Accounts</div>
+                        <ul>
+                            <a href="personalinformation.html">
+                                <li>&nbsp;Personal Information</li>
+                            </a>
+                            <a href="myorder.html">
+                                <li>&nbsp;My Order</li>
+                            </a>
+                            <a href="password.html">
+                                <li>&nbsp;Password Manager</li>
+                            </a>
+                            <a href="logout.html">
+                                <li>&nbsp;Logout</li>
+                            </a>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="notifyBar" class="notification-bar shadow">
+        <button class="close-btn" onclick="hideNotify()">&times;</button>
+
+        <p><strong>Notification : Dinning chair</strong></p>
+        <p>Style your space, without the wait — new arrivals are in!"</p>
+        <p>"Limited-Time Offer: 20% Off All Living Room Sets!"</p>
+        <p>"Fresh Designs. Timeless Comfort."</p>
+        <p>"Back in Stock: Bestselling pieces you’ve been waiting for."</p>
+    </div>
+
+    <!-- =================== FILTER PANEL =================== -->
+    <div id="filterPanel" class="side-filter">
+        <span class="close-filter" onclick="toggleFilter()"><i class="bi bi-x-lg"></i></span>
+
+        <h4 class="mt-4">Filter Products</h4>
+
+        <div class="filter-section-title">Living Room Furnitures</div>
+        <div class="filter-list">
+            <label><input type="checkbox"> Teak Coffee Tables</label>
+            <label><input type="checkbox"> Teak Side Tables</label>
+            <label><input type="checkbox"> Teak TV Units</label>
+            <label><input type="checkbox"> Lounge Chairs</label>
+        </div>
+
+        <div class="filter-section-title">Bedroom Furniture</div>
+        <div class="filter-list">
+            <label><input type="checkbox"> Teak Wardrobes</label>
+            <label><input type="checkbox"> Teak Bedside Tables</label>
+            <label><input type="checkbox"> Teak Dressers & Mirrors</label>
+            <label><input type="checkbox"> Teak Chest of Drawers</label>
+        </div>
+
+        <div class="filter-section-title">Dining Room Furniture</div>
+        <div class="filter-list">
+            <label><input type="checkbox"> Teak Dining Chairs</label>
+            <label><input type="checkbox"> Teak Sideboards</label>
+            <label><input type="checkbox"> Teak Bar Units & Stools</label>
+        </div>
+
+        <div class="filter-section-title">Special Offer</div>
+        <div class="filter-list">
+            <label><input type="checkbox"> Discount</label>
+            <label><input type="checkbox"> Last minute-deals</label>
+            <label><input type="checkbox"> All-inclusive</label>
+        </div>
+
+        <div class="filter-section-title">Price Section</div>
+        <div class="filter-list">
+            <label><input type="checkbox"> Low to High</label>
+            <label><input type="checkbox"> High to Low</label>
+            <label><input type="checkbox"> 2500 & Below</label>
+        </div>
+
+        <div class="filter-section-title">Ratings</div>
+        <div class="filter-list">
+            <label><input type="checkbox"> 5 Star ⭐⭐⭐⭐⭐</label>
+            <label><input type="checkbox"> 4 Star & Above ⭐⭐⭐⭐</label>
+        </div>
+
+        <button class="submit-btn">Submit</button>
+    </div>
+
+    <!-- =================== MAIN PAGE =================== -->
+    <div class="container">
+
+        <div class="category-title">Categories Our Furnitures</div>
+
+        <div class="filter-btn" onclick="toggleFilter()">
+            Filter Products <i class="bi bi-check-lg"></i>
+        </div>
+
+        <!-- ==================== ROW 1 (scrollable) ==================== -->
+        <div class="scroll-row mt-3">
+
+            <!-- 1 -->
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <a href="description.html"><img src="furnitureimages/categoriesimages/categories1.png"></a>
+                <h5 class="mt-3">Teak Coffee Table</h5>
+                <p class="text-muted">Crafted from solid teak wood, this coffee table adds timeless charm to your living
+                    room.</p>
+                <p class="text-warning">Rs.8000</p>
+
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+
+            <!-- 2 -->
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <img src="furnitureimages/categoriesimages/categories2.png">
+                <h5 class="mt-3">Teak Chest of Drawer</h5>
+                <p class="text-muted">A sleek teak chest drawer designed for modern homes with a natural wood finish.
+                </p>
+                <p class="text-warning">Rs.8000</p>
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+
+            <!-- 3 -->
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <img src="furnitureimages/categoriesimages/categories3.png">
+                <h5 class="mt-3">Teak Dresser & Mirrors</h5>
+                <p class="text-muted">Crafted from solid teak wood, this dressers mirrors adds timeless charm to your
+                    living room.</p>
+                <p class="text-warning">Rs.8000</p>
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+
+            <!-- 4 (hidden until scroll) -->
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <img src="furnitureimages/categoriesimages/categories41.png">
+                <h5 class="mt-3">Teak Side Table</h5>
+                <p>Premium side table.</p>
+                <p class="text-warning">Rs.8000</p>
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+
+        </div>
+
+        <!-- ==================== ROW 2 (scrollable) ==================== -->
+        <div class="scroll-row mt-3">
+
+            <!-- 5 -->
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <img src="furnitureimages/categoriesimages/categories4.png">
+                <h5 class="mt-3">Teak Wardrobes images</h5>
+                <p class="text-muted">Crafted from solid teak wood, this
+                    Wardrobes adds timeless charm to your living room.</p>
+                <p class="text-warning">Rs.8000</p>
+
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+
+            <!-- 6 -->
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <img src="furnitureimages/categoriesimages/categories5.png">
+                <h5 class="mt-3">Teak TV Units</h5>
+                <p class="text-muted">Crafted from solid teak wood, this Tv unit adds timeless charm to your living
+                    room.</p>
+                <p class="text-warning">Rs.8000</p>
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+
+            <!-- 7 -->
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <img src="furnitureimages/categoriesimages/categories6.png">
+                <h5 class="mt-3">Teak Sideboards</h5>
+                <p class="text-muted">Crafted from solid teak wood, this Sideboards adds timeless charm to your living
+                    room.</p>
+                <p class="text-warning">Rs.8000</p>
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+
+            <!-- 8 (hidden until scroll) -->
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <img src="furnitureimages/categoriesimages/categories1.png">
+                <h5 class="mt-3">Teak Chest of Drawer</h5>
+                <p class="text-muted">A sleek teak chest drawer designed for modern homes with a natural wood finish.
+                </p>
+                <p class="text-warning">Rs.8000</p>
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+
+        </div>
+
+
+
+
+        <!-- ==================== ROW 3 (scrollable) ==================== -->
+        <div class="scroll-row mt-3">
+
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <img src="furnitureimages/categoriesimages/categories7.png">
+                <h5 class="mt-3">Teak Bar Units & Stools</h5>
+                <p class="text-muted">Crafted from solid teak wood, this Units & tools adds timeless charm to your
+                    living room.</p>
+                <p class="text-warning">Rs.8000</p>
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+
+                <!-- Star rating aligned below Add -->
+                <div class="rating-stars mt-1">★★★★★</div>
+            </div>
+
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <img src="furnitureimages/categoriesimages/categories8.png">
+                <h5 class="mt-3">Teak Bedside Tables</h5>
+                <p class="text-muted">Crafted from solid teak wood, this Beside table adds timeless charm to your living
+                    room.</p>
+                <p class="text-warning">Rs.8000</p>
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <img src="furnitureimages/categoriesimages/categories9.png">
+                <h5 class="mt-3">Teak Coffee Table</h5>
+                <p class="text-muted">Crafted from solid teak wood, this coffee table adds timeless charm to your living
+                    room.</p>
+                <p class="text-warning">Rs.8000</p>
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+
+            <!-- hidden until scroll -->
+            <div class="product-card">
+                <!-- Wishlist Icon -->
+                <button class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <img src="furnitureimages/categoriesimages/categories10.png">
+                <h5 class="mt-3">Teak Coffee Table</h5>
+                <p class="text-muted">Crafted from solid teak wood, this coffee table adds timeless charm to your living
+                    room.</p>
+                <p class="text-warning">Rs.8000</p>
+                <div class="product-footer">
+                    <a href="shoppingcart.html"><button class="shop-btn">Shop now</button></a>
+                    <a href="whislist.html"><span class="add-cart"><i class="bi bi-cart"></i> Add</span></a>
+                </div>
+                <div class="rating-stars">★★★★★</div>
+            </div>
+
+        </div>
+    </div>
+ <!-- ========== FOOTER ========== -->
+<footer class="footer-main">
+  <div class="container">
+    <div class="row gy-4 align-items-start">
+
+      <!-- Left logo -->
+      <div class="col-12 col-md-4 col-lg-3">
+        <div class="footer-logo-circle">
+          Furniture<br/>Casino
+        </div>
+
+        <div class="mt-2 ms-2">
+          <img src="furnitureimages/footer.png" 
+               alt="Small Icon" 
+               style="width:140px; height:auto; display:block; margin-left:-15px;">
+        </div>
+      </div>
+
+      <!-- About us -->
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="footer-title">About Us</div>
+        <a href="#" class="footer-link">Who We Are</a>
+        <a href="#" class="footer-link">Our Mission</a>
+        <a href="#" class="footer-link">How It Works</a>
+        <a href="#" class="footer-link">Success Stories</a>
+      </div>
+
+      <!-- Quick links -->
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="footer-title">Quick Links</div>
+        <a href="#" class="footer-link">Browse</a>
+        <a href="#" class="footer-link">Products</a>
+        <a href="#" class="footer-link">Services</a>
+        <a href="#" class="footer-link">FAQs</a>
+        <a href="#" class="footer-link">Blog</a>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="footer-title">Contact &amp; Social</div>
+        <div class="footer-text">123 Saik Street, Chennai, TN</div>
+        <div class="footer-text">+91-7867980-688</div>
+        <div class="footer-text">furn@furniturecasino.com</div>
+
+        <div class="footer-bottom mt-3">
+          © 2025 Furniture casino. All rights reserved.
+        </div>
+
+        <div class="footer-bottom">
+          <a href="#">Terms &amp; Conditions</a> | 
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+
+      <!-- Social icons -->
+      <div class="col-12 col-md-6 col-lg-2 text-md-end">
+        <div class="footer-title">Follow Us On :</div>
+
+        <div class="footer-social-icons justify-content-md-end">
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-google"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+    
+
+    <script src="jsfiles/categories.js"></script>
+
+</body>
+
+</html>
