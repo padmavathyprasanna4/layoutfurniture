@@ -748,6 +748,41 @@
     </div>
   </div>
 </footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const cards = document.querySelectorAll(".product-card");
+
+  cards.forEach(card => {
+    const img = card.querySelector(".auto-image");
+    const titleEl = card.querySelector(".product-title");
+    const descEl = card.querySelector(".product-desc");
+
+    if (!img || !titleEl || !descEl) return;
+
+    // Read data-* attributes from the <img>
+    const images = img.dataset.images.split(",").map(s => s.trim());
+    const titles = img.dataset.titles.split(",").map(s => s.trim());
+    const descriptions = img.dataset.descriptions.split(",").map(s => s.trim());
+
+    let index = 0;
+
+    function updateCard() {
+      img.src = images[index] || images[0];
+      titleEl.textContent = titles[index] || titles[0];
+      descEl.textContent = descriptions[index] || descriptions[0];
+
+      index = (index + 1) % images.length;
+    }
+
+    // Initial set
+    updateCard();
+
+    // Auto-change every 3 seconds (adjust as you like)
+    setInterval(updateCard, 2000);
+  });
+});
+</script>
+
 
 
 
